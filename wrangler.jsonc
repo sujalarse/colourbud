@@ -1,0 +1,7 @@
+{
+ "name":"colourbud",
+ "main":"worker.js",
+ "compatibility_date":"2026-06-01",
+ "assets":{"directory":"site","binding":"ASSETS"},
+ "d1_databases":[{"binding":"DB","database_name":"colourbud","database_id":"local"}]
+}
